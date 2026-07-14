@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_merc_items": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "tf2buffmod:merc_items"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tf2buffmod:ticktock_music_disc"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_merc_items",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tf2buffmod:ticktock_music_disc"
+    ]
+  },
+  "sends_telemetry_event": false
+}

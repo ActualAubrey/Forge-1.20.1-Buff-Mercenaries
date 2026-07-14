@@ -1,0 +1,15 @@
+{
+  "item.tf2buffmod.soldier_item": "Image of a Soldier",
+  "item.tf2buffmod.engineer_item": "Image of an Engineer",
+
+  "item.tf2buffmod.soldier_spawn_egg": "Soldier Spawn Egg",
+  "item.tf2buffmod.engineer_spawn_egg": "Engineer Spawn Egg",
+
+  "item.tf2buffmod.ticktock_music_disc": "Tick Tock Music Disc",
+  "item.tf2buffmod.ticktock_music_disc.desc": "Tick Tock by Joji",
+
+  "block.tf2buffmod.soldier_block": "Soldier Block",
+  "block.tf2buffmod.engineer_block": "Engineer Block",
+
+  "creativetab.tf2_buff_tab": "TF2 Buff Mercenaries"
+}

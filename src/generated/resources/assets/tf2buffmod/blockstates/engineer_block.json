@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tf2buffmod:block/engineer_block"
+    }
+  }
+}

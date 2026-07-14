@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "tag": "minecraft:music_discs"
+    },
+    "T": {
+      "tag": "tf2buffmod:merc_items"
+    }
+  },
+  "pattern": [
+    "TTT",
+    "TDT",
+    "TTT"
+  ],
+  "result": {
+    "item": "tf2buffmod:ticktock_music_disc"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,31 @@
+{
+  "rolandahh": {
+    "sounds": [
+      "tf2buffmod:rolandahh"
+    ]
+  },
+  "ticktock_music": {
+    "sounds": [
+      {
+        "name": "tf2buffmod:ticktock_music",
+        "stream": true
+      }
+    ]
+  },
+  "engineerdeath": {
+    "sounds": [ "tf2buffmod:entity/engineerdeath"
+    ]
+  },
+  "engineeridle": {
+    "sounds": [ "tf2buffmod:entity/engineeridle"
+    ]
+  },
+  "soldieridle": {
+    "sounds": [ "tf2buffmod:entity/soldieridle"
+    ]
+  },
+  "soldierdeath": {
+    "sounds": [ "tf2buffmod:entity/soldierdeath"
+    ]
+  }
+}

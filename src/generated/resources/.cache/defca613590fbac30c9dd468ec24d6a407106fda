@@ -1,0 +1,7 @@
+// 1.20.1	2026-07-13T03:06:13.1423599	Block States: tf2buffmod
+640c2aaabe519a73489b07125b15985168e8e13e assets/tf2buffmod/blockstates/engineer_block.json
+ac5d2f9e4e50b1bf5e5ff7a17e1fb4a874e7781d assets/tf2buffmod/blockstates/soldier_block.json
+85b8c06f07713c5bcf19afbb908146a4eae81c70 assets/tf2buffmod/models/block/engineer_block.json
+0f0b5b92a3ef92cdc8b5b66135055867c37c1e8d assets/tf2buffmod/models/block/soldier_block.json
+ea03f8c295355add11907aae886aff7decae33d4 assets/tf2buffmod/models/item/engineer_block.json
+a2436a27742099a35cc65b1496969d2c0456a51d assets/tf2buffmod/models/item/soldier_block.json

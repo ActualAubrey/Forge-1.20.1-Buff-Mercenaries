@@ -1,0 +1,11 @@
+// 1.20.1	2026-07-13T03:06:13.1443595	Recipes
+e802b190548ab6aa78ba2888e69cff6de2f6661b data/tf2buffmod/advancements/recipes/misc/engineer_block.json
+2bb6f24a2845127aabbf637bbf5209263adc8943 data/tf2buffmod/advancements/recipes/misc/engineer_item.json
+baa9a61fdc7cf819999e00ba87e57130bcefa27e data/tf2buffmod/advancements/recipes/misc/soldier_block.json
+58cf7b34f51e1d6a2a7370b9196122a483e14791 data/tf2buffmod/advancements/recipes/misc/soldier_item.json
+557acdf50ffdcb0d9ded2cca0f2d3234ad5ef726 data/tf2buffmod/advancements/recipes/misc/ticktock_music_disc.json
+e74adeb44a727ea36e4b10ae5e8fad17174701b1 data/tf2buffmod/recipes/engineer_block.json
+aec20aeef3a8e7c1a1b92748a49f448b257783f0 data/tf2buffmod/recipes/engineer_item.json
+d8f8b25811fa6f61be7d0a3ccb8e76b9a7803c3d data/tf2buffmod/recipes/soldier_block.json
+1b1ff4c5df3a9a9b7b7155465180ec96f9097f80 data/tf2buffmod/recipes/soldier_item.json
+c05863ca353871ae630724e0f86f1f94a16ab999 data/tf2buffmod/recipes/ticktock_music_disc.json

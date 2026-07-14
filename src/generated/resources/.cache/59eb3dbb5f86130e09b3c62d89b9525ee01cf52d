@@ -1,0 +1,5 @@
+// 1.20.1	2026-07-13T03:06:13.1433598	Loot Tables
+2ab41b27312dfba831a84e37be04158820d1b4b8 data/tf2buffmod/loot_tables/blocks/engineer_block.json
+af333dc36be6d3dccba89327b06a1ae807911ce6 data/tf2buffmod/loot_tables/blocks/soldier_block.json
+d19b1bf962df81f9c3b4e61b989482f0b11a71e1 data/tf2buffmod/loot_tables/entities/engineer.json
+2bc82674e187b5d30fa591d2ad07f18d985e1c3e data/tf2buffmod/loot_tables/entities/soldier.json

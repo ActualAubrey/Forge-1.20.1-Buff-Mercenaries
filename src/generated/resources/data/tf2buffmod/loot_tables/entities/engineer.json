@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tf2buffmod:engineer_item"
+        }
+      ],
+      "rolls": 9.0
+    }
+  ],
+  "random_sequence": "tf2buffmod:entities/engineer"
+}

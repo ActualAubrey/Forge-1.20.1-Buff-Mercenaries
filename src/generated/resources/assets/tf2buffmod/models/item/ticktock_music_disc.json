@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tf2buffmod:item/ticktock_music_disc"
+  }
+}

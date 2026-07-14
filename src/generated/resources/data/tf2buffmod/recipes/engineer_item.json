@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tf2buffmod:engineer_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "tf2buffmod:engineer_item"
+  }
+}
