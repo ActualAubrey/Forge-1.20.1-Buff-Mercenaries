@@ -26,10 +26,7 @@ public class ModEntities {
     public static final RegistryObject<EntityType<BottleProjectileEntity>> BOTTLE_PROJECTILE =
             ENTITY_TYPES.register("bottle_projectile", () ->
                     EntityType.Builder.<BottleProjectileEntity>of(BottleProjectileEntity::new, MobCategory.MISC)
-                            .sized(0.3F, 0.3F)
-                            .clientTrackingRange(8)
-                            .updateInterval(1)
-                            .build("bottle_projectile"));
+                            .sized(0.3F, 0.3F).clientTrackingRange(8).updateInterval(1).build("bottle_projectile"));
 
 
 
